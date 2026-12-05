@@ -48,3 +48,18 @@ class Solution {
         f(sign+2,arr);
     }
 }
+/*
+
+
+my task is to slove- leetcode
+1361. Validate Binary Tree Nodes (Medium — Free): Given n and two arrays leftChild[] and rightChild[] instead of TreeNode objects; validate whether they form one valid binary tree.https://leetcode.com/problems/validate-binary-tree-nodes/
+
+1104. Path In Zigzag Labelled Binary Tree (Medium — Free): Uses the exact array-style complete binary tree indexing (parent = label / 2, children 2*i and 2*i + 1) with alternating row directions.https://leetcode.com/problems/path-in-zigzag-labelled-binary-tree/
+
+2196. Create Binary Tree From Descriptions (Medium — Free): The tree is given purely as a 2D array descriptions[i] = [parent, child, isLeft].https://leetcode.com/problems/create-binary-tree-from-descriptions/
+
+331. Verify Preorder Serialization of a Binary Tree (Medium — Free): Given only a comma-separated preorder array/string with # for null—you must verify the tree without building TreeNode objects.https://leetcode.com/problems/verify-preorder-serialization-of-a-binary-tree/
+
+666. Path Sum IV (Medium — LeetCode Premium): The closest match to your 2*i + 1 / 2*i + 2 array formula—the entire binary tree is passed as a single int[] array encoding (depth, position, value).https://leetcode.com/problems/path-sum-iv/
+
+*/
